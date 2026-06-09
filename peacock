@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Web Page</title>
+</head>
+<body>
+    <h1>[Your Name]'s Web Page</h1>
+    <img src="Peacock.jpg" alt="A beautiful peacock">
+</body>
+</html>
